@@ -1,0 +1,15 @@
+python-dotenv
+python-docx
+langchain
+numpy
+faiss-cpu
+sentence-transformers
+ollama
+requests
+gradio
+pypandoc
+pymupdf
+pytest
+torch
+transformers
+scikit-learn
